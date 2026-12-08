@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guest Wi-Fi Authentication</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.portal {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 25px #00000015;
+    text-align: center;
+    max-width: 380px;
+    width: 100%;
+}
+.error {
+    color: #dc2626;
+    font-size: 56px;
+}
+h1 { font-size: 25px; }
+p { color: #555; line-height: 1.6; }
+.payment {
+    background: #f3f4f6;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 25px 0;
+}
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+}
+small { color: #999; }
+</style>
+</head>
+<body>
+<div class="portal">
+    <small>GUEST NETWORK | SECURE AUTHENTICATION</small>
+    <div class="error">&#9888;</div>
+    <h1>Access Denied</h1>
+    <p>Internet access is reserved for paying customers.</p>
+    <div class="payment">
+        <small>OUTSTANDING BALANCE</small>
+        <h1>🍺 1 Pint of Beer</h1>
+        <p>Please approach the homeowner with a pint of beer to begin authentication.</p>
+    </div>
+    <button onclick="alert('Payment not detected. Please supply beer to the homeowner and try again.')">
+        Verify Payment
+    </button>
+    <p><small>Error 402 — Payment Required</small></p>
+</div>
+</body>
+</html>
